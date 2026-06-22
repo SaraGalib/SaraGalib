@@ -31,7 +31,7 @@ I'm a **19-year-old inventor, founder, and researcher** from Al-Qassim, Saudi Ar
 
 | Project | What it is | Status |
 |--------|-----------|--------|
-| 🤖 **[AInurse](https://github.com/SaraGalib)** | AI predictive patient monitoring · real-time risk scores · HL7/FHIR HIS integration | ![Active](https://img.shields.io/badge/Patent-Active-7C3AED?style=flat-square) |
+| 🤖 **[AInurse](https://github.com/SaraGalib)** |  · HL7/FHIR HIS integration | ![Active](https://img.shields.io/badge/Patent-Active-7C3AED?style=flat-square) |
 | 🌿 **Saudi Palm Cup** | Biodegradable cups from date palm fronds via thermal compression | ![Ministry Interest](https://img.shields.io/badge/Ministry-Interest-10B981?style=flat-square) |
 | 💓 **Fetal Monitoring Belt** | Non-invasive fetal heartbeat monitoring via microfiber sensors | ![Published](https://img.shields.io/badge/IJHS-Published-0EA5E9?style=flat-square) |
 
