@@ -27,22 +27,14 @@ I'm a **19-year-old inventor, founder, and researcher** from Al-Qassim, Saudi Ar
 
 ---
 
-## 🔬 Inventions
 
-| Project | What it is | Status |
-|--------|-----------|--------|
-| 🤖 **[AInurse](https://github.com/SaraGalib)** |  · HL7/FHIR HIS integration | ![Active](https://img.shields.io/badge/Patent-Active-7C3AED?style=flat-square) |
-| 🌿 **Saudi Palm Cup** | Biodegradable cups from date palm fronds via thermal compression | ![Ministry Interest](https://img.shields.io/badge/Ministry-Interest-10B981?style=flat-square) |
-| 💓 **Fetal Monitoring Belt** | Non-invasive fetal heartbeat monitoring via microfiber sensors | ![Published](https://img.shields.io/badge/IJHS-Published-0EA5E9?style=flat-square) |
 
----
 
 ## 🏅 Milestones
 
 ```
 2026  ──  KIWIE International Exhibition · Seoul, Korea (July)
 2026  ──  BIO Middle East Exhibitor · Riyadh (December)  
-2026  ──  Published · International Journal of Health Sciences
 2025  ──  1st Place · Al-Qassim Healthcare Innovation Hackathon
 2025  ──  Minister of Health Roundtable Invitee
 2025  ──  SFDA Innovative MD Pathway Application Submitted
