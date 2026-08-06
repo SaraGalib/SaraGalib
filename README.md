@@ -47,26 +47,10 @@ I'm a **19-year-old inventor, founder, and researcher** from Al-Qassim, Saudi Ar
 2025  ──  Minister of Health Roundtable Invitee
 2025  ──  SFDA Innovative MD Pathway Application Submitted
 2025  ──  CPD: Hospital Operations Management Professional
-2025  ──  Patent Filed · AInurse · SA 1020250063
+
 ```
 
 ---
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![HL7 FHIR](https://img.shields.io/badge/HL7%2FFHIR-E84A3F?style=flat-square&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat-square&logo=webflow&logoColor=white)
-
-</div>
-
 ---
 
 ## 🏛️ Affiliations
