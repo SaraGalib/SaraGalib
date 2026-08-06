@@ -20,8 +20,8 @@
 I'm a **19-year-old inventor, founder, and researcher** from Al-Qassim, Saudi Arabia — building AI systems that protect patients, sustainable materials from agricultural waste, and medical devices for maternal care.
 
 - 🏛️ **Founder & CEO** of [IIST](https://github.com/SaraGalib) — Innovation Institute for Science & Technology, incubated at Riyadah Health Accelerator
-- 🎓 **Optometry Student** at Qassim University · **Bioinformatics Researcher** affiliated with KAUST
-- 🤖 Creator of **AInurse** — AI predictive patient monitoring · Patent Active (SA 1020250063)
+- 🎓 **Optometry Student** at Qassim University · 
+
 - 📄 **Published** in the International Journal of Health Sciences · April 2026
 - 🏆 **KIWIE 2026** Seoul · **BIO Middle East 2026** Riyadh · 1st Place Healthcare Innovation Hackathon
 
